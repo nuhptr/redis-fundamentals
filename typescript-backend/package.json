@@ -1,0 +1,27 @@
+{
+   "name": "redis-typescript-backend",
+   "version": "1.0.0",
+   "description": "Production-grade Redis usage in a TypeScript + Hono backend using MVC architecture and SOLID principles.",
+   "type": "module",
+   "engines": {
+      "node": ">=26.0.0"
+   },
+   "scripts": {
+      "dev": "bun --watch src/index.ts",
+      "dev:memory": "REDIS_DRIVER=memory bun --watch src/index.ts",
+      "start": "bun run src/index.ts",
+      "typecheck": "bunx tsc --noEmit",
+      "format": "bunx prettier --write .",
+      "format:check": "bunx prettier --check .",
+      "test": "bun test"
+   },
+   "dependencies": {
+      "hono": "^4.13.23",
+      "ioredis": "^5.4.2"
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "prettier": "^3.10.2",
+      "typescript": "^5.7.3"
+   }
+}
